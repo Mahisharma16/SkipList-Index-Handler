@@ -1,0 +1,35 @@
+{
+  "name": "skiplist-index-handler",
+  "version": "1.0.0",
+  "description": "Skiplist-based indexing layer with Node.js, Express and MongoDB",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "client": "cd client && npm run dev",
+    "client:build": "cd client && npm run build",
+    "benchmark": "node scripts/benchmark.js",
+    "test-prob": "bash scripts/test_prob.sh",
+    "test": "mocha --recursive"
+  },
+  "keywords": ["skiplist","index","express","mongodb"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.4.0",
+    "morgan": "^1.10.0",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5",
+    "ws": "^8.13.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22",
+    "mocha": "^10.2.0",
+    "chai": "^4.3.8",
+    "supertest": "^6.3.3",
+    "node-fetch": "^2.6.7",
+    "ws": "^8.13.0",
+    "mongodb-memory-server": "^8.12.0"
+  }
+}
